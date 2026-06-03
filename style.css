@@ -1,0 +1,112 @@
+/* 1. Global Reset & Box Sizing */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Document & Root Setup */
+:root {
+  --primary-color: #0070f3;
+  --text-color: #333333;
+  --bg-color: #ffffff;
+  --font-main: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* 3. Smooth Behavior & Height Fixes */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-main);
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Media & Form Element Resets */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 5. Clean Link Styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 6. Text Accessibility Wrap */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "sidebar header header header"
+    "sidebar main   main   main";
+}
+
+.header {
+  grid-area: header;
+}
+
+.sidebar {
+  grid-area: sidebar;
+}
+
+.main {
+  grid-area: main;
+}
+
+.search-icon,
+.notification-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.panda-icon-small {
+  width: 50px;
+  height: 50px;
+}
+
+.panda-icon-big {
+  width: 70px;
+  height: 70px;
+}
+
+.search-bar {
+  background-color: #e2e8f0;
+  border-radius: 20px;
+  border: none;
+  padding: 16px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
