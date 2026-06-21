@@ -74,7 +74,7 @@ h6 {
 .header {
   grid-area: header;
   padding: 20px 50px;
-  /* background: rebeccapurple; */
+  background: rebeccapurple;
 }
 
 .header .nav-first-row {
@@ -115,6 +115,34 @@ h6 {
 
 .sidebar {
   grid-area: sidebar;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 20px 0 0 20px;
+  font-weight: bold;
+  background: #1992D4;
+  color: white;
+}
+
+.sidebar-header,
+.sidebar-body>div,
+.sidebar-footer>div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sidebar-body>div,
+.sidebar-footer>div {
+  gap: 25px;
+}
+
+.sidebar-body,
+.sidebar-footer {
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
 .main {
@@ -163,6 +191,11 @@ h6 {
 .icon {
   width: 20px;
   height: 20px;
+}
+
+.dashboard-sidebar-icon .icon {
+  width: 40px;
+  height: 40px;
 }
 
 .nav-buttons-container {
