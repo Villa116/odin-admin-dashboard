@@ -3,7 +3,7 @@
 A modern, responsive, and data-dense Admin Dashboard built as part of The Odin Project curriculum. This project focuses heavily on mastering complex multi-column layouts using asymmetric CSS Grid, precise Flexbox alignments, and semantic HTML5 design.
 
 <p align="center">
-  <img src="./Odin Admin Dashboard Preview.jpg" width="600" alt="Odin Admin Dashboard App Screenshot">
+  <img src="./Odin_Admin_Dashboard_Preview.png" width="600" alt="Odin Admin Dashboard App Screenshot">
 </p>
 
 ---
@@ -44,7 +44,7 @@ The layout maps to a robust multi-tier CSS layout architecture:
 
 ## 🚀 Live Demo
 
-[👉 Click here to view the live deployment of the Odin Admin Dashboard!](https://yourusername.github.io/odin-admin-dashboard/)
+[👉 Click here to view the live deployment of the Odin Admin Dashboard!](https://villa116.github.io/odin-admin-dashboard/)
 
 ---
 
@@ -97,7 +97,7 @@ margin-bottom: 15px;
 1. Clone the repo
 
    ```Bash
-   git clone [https://github.com/yourusername/odin-admin-dashboard.git](https://github.com/yourusername/odin-admin-dashboard.git)
+   git clone (https://github.com/Villa116/odin-admin-dashboard.git)
    ```
 
 2. Enter the folder
