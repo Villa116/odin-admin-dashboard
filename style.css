@@ -317,3 +317,21 @@ hr {
 .user3-profile-pic {
   background: #FDA4AF;
 }
+
+@media screen and (max-width: 900px) {
+  .main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .container {
+    display: grid;
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar";
+  }
+}
